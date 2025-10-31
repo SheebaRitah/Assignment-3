@@ -1,0 +1,24 @@
+[
+    {
+        "student_id": "UG001",
+        "name": "Alice",
+        "marks": {
+            "Math": 85,
+            "English": 78,
+            "Science": 90
+        },
+        "grade": "A"
+    },
+    {
+        "student_id": "PG002",
+        "name": "Brian",
+        "marks": {
+            "Math": 75,
+            "English": 80,
+            "Research": 88
+        },
+        "grade": "A",
+        "research_topic": "AI in Agriculture",
+        "thesis_evaluation": "Pass"
+    }
+]

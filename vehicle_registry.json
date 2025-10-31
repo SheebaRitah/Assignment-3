@@ -1,0 +1,29 @@
+[
+    {
+        "plate_number": "UG123CAR",
+        "owner": "Alice",
+        "engine_cc": 1800,
+        "base_tax": 50000,
+        "tax": 50090.0,
+        "type": "Car",
+        "passenger_capacity": 5
+    },
+    {
+        "plate_number": "UG456TRK",
+        "owner": "Bob",
+        "engine_cc": 3000,
+        "base_tax": 80000,
+        "tax": 81200.0,
+        "type": "Truck",
+        "load_capacity": 12000
+    },
+    {
+        "plate_number": "UG789BIK",
+        "owner": "Charlie",
+        "engine_cc": 150,
+        "base_tax": 30000,
+        "tax": 50000,
+        "type": "Motorbike",
+        "bike_type": "boda"
+    }
+]
